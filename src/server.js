@@ -22,7 +22,8 @@ app.get("/api/users",(req,res)=>{
     res.json([
         {id:1 , name:"chandan"},
         {id:2 , name:"rahul"},
-        {id:3 , name:"mohit"}
+        {id:3 , name:"mohit"},
+        {id:4 , name:"karan"}
     ]);
 });
 
